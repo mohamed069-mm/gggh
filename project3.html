@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Star Gaze | Sign Up</title>
+   <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&display=swap" rel="stylesheet">
+   <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;700&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+   <header class="main-header">
+      <div class="logo-area">
+         <a href="preject.html" class="brand-logo">&#9733; Star Gaze</a>
+      </div>
+      <nav class="main-nav">
+         <a href="preject.html">Home</a> |
+         <a href="project2.html">Events &amp; Schedule</a> |
+         <a href="project3.html" class="nav-cta active">Sign Up</a>
+      </nav>
+   </header>
+
+   <main>
+      <section class="signup-section">
+         <h2>Join Star Gaze Club</h2>
+         <div class="container">
+            <div class="formImage">
+               <div class="planType">
+                  <h3>Plan Type</h3>
+                  <div class="option">
+                     <label for="free">Free Observer</label>
+                     <input type="radio" id="free" name="plan" value="free" checked>
+                  </div>
+                  <div class="option">
+                     <label for="student">Student Explorer</label>
+                     <input type="radio" id="student" name="plan" value="student">
+                  </div>
+                  <div class="option">
+                     <label for="professional">Astronomer Pro</label>
+                     <input type="radio" id="professional" name="plan" value="professional">
+                  </div>
+               </div>
+            </div>
+
+            <div class="formData">
+               <h2>Sign Up</h2>
+               <p>Create an account and join our upcoming night-sky expeditions.</p>
+               <form action="preject.html" method="get">
+                  <label for="fullname">Full Name</label>
+                  <input type="text" id="fullname" name="fullname" required minlength="3">
+
+                  <label for="email">Email</label>
+                  <input type="email" id="email" name="email" required>
+
+                  <label for="pass1">Password</label>
+                  <input type="password" id="pass1" name="pass1" required minlength="6">
+
+                  <label for="experience">Experience Level</label>
+                  <select id="experience" name="experience" required>
+                     <option value="">Select your level</option>
+                     <option value="beginner">Beginner</option>
+                     <option value="intermediate">Intermediate</option>
+                     <option value="advanced">Astrophotographer</option>
+                  </select>
+
+                  <div class="checkbox-row">
+                     <input type="checkbox" id="terms" required>
+                     <label for="terms">I agree to the night-sky safety rules.</label>
+                  </div>
+
+                  <input type="submit" value="Sign Up">
+               </form>
+            </div>
+         </div>
+      </section>
+   </main>
+
+   <footer class="main-footer">
+      <p>Copyright &copy; 2026 Star Gaze</p>
+      <p>
+         <a href="preject.html">Home</a> |
+         <a href="project2.html">Events &amp; Schedule</a> |
+         <a href="project3.html">Sign Up</a> |
+         <a href="#top">Go to top</a>
+      </p>
+   </footer>
+</body>
+</html>
